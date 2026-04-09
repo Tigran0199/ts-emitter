@@ -1,0 +1,15 @@
+{
+  "name": "ts-super-emitter",
+  "version": "1.0.0",
+  "main": "dist/Emitter.js",
+  "types": "dist/Emitter.d.ts",
+  "files": ["dist"],
+  "keywords": ["emitter", "event", "typescript"],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
